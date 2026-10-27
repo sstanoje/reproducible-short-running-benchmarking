@@ -1,0 +1,28 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:rmad_modified_wilcoxon_pinned_hyper_threading}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{2}{c}{\textbf{Single-threaded}}
+  & \multicolumn{2}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  & \multicolumn{2}{c}{\textbf{D+Pinned-HT vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{D+Pinned-HT vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{-0.06} & \sig{-0.22} & \notsig{-0.40} & \notsig{-0.09} \\
+  \busyserverUMA{}  & \sig{-3.57} & \sig{-2.26} & \sig{-2.47} & \sig{-12.85} \\
+  \laptop{}  & \notsig{-0.27} & \sig{-0.92} & \notsig{-1.56} & \notsig{-1.24} \\
+  \idealserverNUMA{}  & \notsig{-0.09} & \sig{-0.15} & \sig{-1.37} & \notsig{-0.85} \\
+  \busyserverNUMA{}  & \notsig{-0.40} & \sig{-1.70} & \sig{-5.12} & \notsig{-6.89} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

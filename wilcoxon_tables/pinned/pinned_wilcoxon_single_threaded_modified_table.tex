@@ -1,0 +1,30 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:rmad_modified_wilcoxon_pinned}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{4}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-9}
+  & \multicolumn{2}{c}{\textbf{R-Pinned vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+Pinned vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{R-Pinned vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+Pinned vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{0.01} & \sig{0.10} & \notsig{0.01} & \sig{-0.07} & \sig{0.42} & \sig{0.54} & \sig{-0.52} & \notsig{-0.07} \\
+  \busyserverUMA{}  & \sig{0.03} & \sig{0.26} & \notsig{-0.54} & \sig{-0.81} & \sig{3.80} & \sig{3.91} & \notsig{-1.29} & \notsig{-12.84} \\
+  \laptop{}  & \notsig{0.00} & \sig{0.17} & \notsig{-0.13} & \sig{-0.96} & \sig{0.83} & \notsig{0.00} & \sig{-2.03} & \notsig{-1.12} \\
+  \idealserverNUMA{}  & \notsig{0.00} & \sig{0.02} & \notsig{-0.02} & \notsig{0.00} & \sig{1.17} & \notsig{0.15} & \sig{-1.15} & \sig{-0.85} \\
+  \busyserverNUMA{}  & \sig{0.08} & \sig{0.07} & \notsig{-0.49} & \notsig{-0.77} & \sig{4.39} & \sig{6.55} & \notsig{-3.40} & \notsig{-7.60} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:time_modified_wilcoxon_process_priority}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-11}
+  & \multicolumn{2}{c}{\textbf{R+PriorityDef vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+PriorityInc vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{R+PriorityDef vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{MTR+PriorityDef vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+PriorityInc vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{-0.01} & \notsig{0.00} & \notsig{-0.63} & \notsig{-0.01} & \notsig{-0.01} & \notsig{0.00} & \notsig{-0.13} & \notsig{0.00} & \notsig{0.00} & \notsig{0.00} \\
+  \busyserverUMA{}  & \notsig{0.00} & \notsig{0.01} & \notsig{16.92} & \notsig{-1.52} & \notsig{0.01} & \notsig{0.00} & \sig{6.77} & \sig{15.12} & \sig{-9.99} & \sig{-11.19} \\
+  \laptop{}  & \notsig{0.00} & \notsig{-0.01} & \notsig{-1.67} & \sig{-1.26} & \notsig{0.12} & \notsig{-0.11} & \notsig{0.03} & \notsig{0.00} & \notsig{1.03} & \sig{0.94} \\
+  \idealserverNUMA{}  & \notsig{0.04} & \notsig{0.00} & \notsig{0.00} & \sig{0.22} & \notsig{-0.03} & \notsig{0.08} & \notsig{-0.09} & \notsig{0.00} & \notsig{-0.08} & \notsig{0.00} \\
+  \busyserverNUMA{}  & \notsig{-0.01} & \notsig{0.00} & \notsig{-0.75} & \notsig{-0.72} & \notsig{0.04} & \sig{0.11} & \sig{10.61} & \sig{14.22} & \sig{-20.67} & \sig{-11.48} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

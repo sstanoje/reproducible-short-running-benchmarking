@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:time_modified_wilcoxon_c_states}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-11}
+  & \multicolumn{2}{c}{\textbf{R+C0-9 vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+C0 vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{R+C0-9 vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{MTR+C0-9 vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{D+C0 vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{-0.01} & \notsig{0.00} & \notsig{-0.35} & \sig{0.67} & \notsig{0.00} & \notsig{0.00} & \notsig{-0.19} & \notsig{0.00} & \notsig{0.07} & \notsig{0.00} \\
+  \busyserverUMA{}  & \notsig{0.00} & \sig{0.02} & \notsig{-0.02} & \sig{0.52} & \notsig{-0.04} & \notsig{0.10} & \notsig{-0.05} & \notsig{0.00} & \notsig{-0.19} & \notsig{-1.41} \\
+  \laptop{}  & \notsig{0.00} & \notsig{0.08} & \notsig{-0.25} & \sig{-1.09} & \notsig{0.02} & \notsig{-0.13} & \notsig{0.17} & \notsig{0.00} & \sig{3.10} & \notsig{1.87} \\
+  \idealserverNUMA{}  & \notsig{0.00} & \notsig{0.01} & \notsig{0.00} & \notsig{0.02} & \notsig{-0.06} & \notsig{0.00} & \sig{-0.43} & \notsig{0.00} & \notsig{0.32} & \notsig{0.00} \\
+  \busyserverNUMA{}  & \notsig{0.00} & \notsig{0.00} & \notsig{-0.70} & \notsig{-0.71} & \notsig{-0.05} & \sig{0.12} & \notsig{-0.08} & \notsig{1.89} & \notsig{1.02} & \notsig{0.00} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

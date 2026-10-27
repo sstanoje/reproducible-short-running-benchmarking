@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:time_modified_wilcoxon_heap}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{2}{c}{\textbf{Single-threaded}}
+  & \multicolumn{3}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-6}
+  & \multicolumn{1}{c}{\textbf{R-FixedHeap vs. \recommended{}}}
+  & \multicolumn{1}{c}{\textbf{D+FixedHeap vs. \default{}}}
+  & \multicolumn{1}{c}{\textbf{R-FixedHeap vs. \recommended{}}}
+  & \multicolumn{1}{c}{\textbf{MTR-FixedHeap vs. \mtrecommended{}}}
+  & \multicolumn{1}{c}{\textbf{D+FixedHeap vs. \default{}}} \\
+  \cmidrule(lr){2-2}\cmidrule(lr){3-3}\cmidrule(lr){4-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+  & \textbf{ML} & \textbf{ML} & \textbf{ML} & \textbf{ML} & \textbf{ML}
+  \\
+  \midrule
+  \idealserverUMA{}  & \sig{1.60} & \sig{-3.45} & \sig{3.95} & \sig{8.25} & \sig{-4.89} \\
+  \busyserverUMA{}  & \sig{3.45} & \sig{-4.39} & \sig{3.39} & \sig{12.08} & \sig{-22.71} \\
+  \laptop{}  & \sig{2.90} & \sig{-2.88} & \sig{4.00} & \sig{8.72} & \sig{-5.91} \\
+  \idealserverNUMA{}  & \sig{3.28} & \sig{-5.09} & \sig{3.75} & \sig{7.60} & \sig{-7.87} \\
+  \busyserverNUMA{}  & \sig{3.36} & \sig{-4.27} & \sig{4.06} & \sig{7.61} & \sig{-9.90} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

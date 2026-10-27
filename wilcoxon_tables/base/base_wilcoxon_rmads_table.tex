@@ -1,0 +1,33 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:base_wilcoxon_rmads}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{2}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-9}
+  & \multicolumn{2}{c}{\textbf{\recommended{} vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{\recommended{} vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{\recommended{} vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{\mtrecommended{} vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+  & \textbf{ML} & \textbf{UL}
+  & \textbf{ML} & \textbf{UL}
+  & \textbf{ML} & \textbf{UL}
+  & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \sig{-0.52} & \sig{-0.89} & \sig{-1.01} & \notsig{-0.33} & \sig{-0.55} & \notsig{0.00} & \notsig{-0.19} & \notsig{-0.12} \\
+  \busyserverUMA{}  & \sig{-3.91} & \sig{-2.67} & \sig{-3.66} & \sig{-13.03} & \sig{-4.97} & \sig{-4.76} & \notsig{-0.47} & \sig{-12.10} \\
+  \laptop{}  & \sig{-0.94} & \sig{-1.94} & \sig{-3.56} & \sig{-1.29} & \sig{-0.97} & \notsig{0.00} & \sig{-2.10} & \sig{-0.70} \\
+  \idealserverNUMA{}  & \sig{-0.38} & \sig{-0.33} & \sig{-1.93} & \sig{-0.88} & \sig{-0.64} & \sig{-0.48} & \sig{-1.50} & \notsig{0.00} \\
+  \busyserverNUMA{}  & \sig{-2.80} & \sig{-3.19} & \sig{-6.47} & \sig{-8.10} & \sig{-3.45} & \sig{-4.52} & \notsig{-1.70} & \sig{-3.58} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:time_modified_wilcoxon_hyper_threading}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{4}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-9}
+  & \multicolumn{2}{c}{\textbf{R+HTreading vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-HTreading vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{R+HTreading vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-HTreading vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{-0.48} & \notsig{-0.01} & \notsig{0.42} & \notsig{0.31} & \sig{-1.31} & \sig{-1.49} & \notsig{-1.36} & \sig{15.79} \\
+  \busyserverUMA{}  & \sig{6.81} & \sig{4.54} & \notsig{-1.00} & \sig{8.27} & \sig{16.37} & \sig{13.42} & \notsig{1.98} & \sig{19.89} \\
+  \laptop{}  & \notsig{0.00} & \sig{0.24} & \notsig{0.00} & \sig{-1.76} & \notsig{-0.06} & \notsig{0.00} & \notsig{-0.79} & \sig{16.00} \\
+  \idealserverNUMA{}  & \sig{-1.45} & \notsig{-0.04} & \sig{1.18} & \notsig{0.02} & \sig{-2.45} & \sig{-0.60} & \notsig{-0.05} & \sig{15.25} \\
+  \busyserverNUMA{}  & \sig{10.84} & \sig{3.76} & \notsig{-2.00} & \sig{8.09} & \sig{16.15} & \sig{11.00} & \notsig{1.51} & \sig{15.48} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

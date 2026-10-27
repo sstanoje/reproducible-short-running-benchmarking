@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:rmad_modified_wilcoxon_turbo_boost_scaling_governors}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-11}
+  & \multicolumn{2}{c}{\textbf{\shortstack{R+TurboBoost+Powersave/\\Schedutil} vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost+Performance vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{\shortstack{R+TurboBoost+Powersave/\\Schedutil} vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{\shortstack{MTR+TurboBoost+Powersave/\\Schedutil} vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost+Performance vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{0.05} & \sig{0.10} & \notsig{-0.04} & \sig{-0.24} & \notsig{-0.01} & \sig{0.24} & \notsig{0.08} & \notsig{0.00} & \notsig{-0.04} & \notsig{-0.12} \\
+  \busyserverUMA{}  & \sig{0.09} & \sig{0.07} & \notsig{-1.00} & \sig{-0.40} & \sig{0.07} & \sig{0.11} & \notsig{0.08} & \notsig{1.52} & \notsig{0.36} & \notsig{0.48} \\
+  \laptop{}  & \sig{0.44} & \sig{0.16} & \notsig{-0.13} & \sig{-0.91} & \sig{0.09} & \sig{0.18} & \sig{1.94} & \sig{0.92} & \sig{-1.56} & \notsig{-0.70} \\
+  \idealserverNUMA{}  & \notsig{0.03} & \sig{0.02} & \sig{-0.13} & \sig{-0.11} & \sig{0.25} & \notsig{0.00} & \sig{1.69} & \notsig{0.00} & \notsig{-0.08} & \sig{-0.13} \\
+  \busyserverNUMA{}  & \sig{5.53} & \sig{1.66} & \notsig{0.68} & \sig{-1.39} & \sig{1.22} & \sig{0.75} & \sig{3.16} & \sig{1.05} & \notsig{-0.17} & \notsig{1.56} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

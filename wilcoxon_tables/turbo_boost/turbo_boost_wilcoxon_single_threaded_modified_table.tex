@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:rmad_modified_wilcoxon_turbo_boost}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-11}
+  & \multicolumn{2}{c}{\textbf{R+TurboBoost vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{R+TurboBoost vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{MTR+TurboBoost vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \notsig{0.00} & \sig{0.03} & \notsig{-0.03} & \sig{-0.17} & \notsig{0.02} & \notsig{0.00} & \notsig{0.10} & \notsig{0.00} & \notsig{-0.02} & \notsig{-0.12} \\
+  \busyserverUMA{}  & \sig{1.97} & \sig{1.44} & \sig{-0.86} & \sig{-0.36} & \sig{0.68} & \sig{0.66} & \notsig{0.91} & \notsig{1.49} & \notsig{-0.06} & \notsig{-2.27} \\
+  \laptop{}  & \sig{0.14} & \sig{0.15} & \notsig{-0.38} & \sig{-1.10} & \sig{0.08} & \sig{0.18} & \sig{1.24} & \sig{1.14} & \sig{-1.65} & \notsig{-0.70} \\
+  \idealserverNUMA{}  & \notsig{0.04} & \sig{0.06} & \notsig{-0.14} & \notsig{-0.04} & \sig{0.04} & \notsig{0.00} & \notsig{0.07} & \notsig{0.04} & \notsig{-0.17} & \sig{-0.13} \\
+  \busyserverNUMA{}  & \sig{3.42} & \sig{2.55} & \notsig{0.69} & \notsig{-0.56} & \sig{1.03} & \sig{0.81} & \notsig{-0.05} & \notsig{0.07} & \sig{-0.93} & \sig{-1.08} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}

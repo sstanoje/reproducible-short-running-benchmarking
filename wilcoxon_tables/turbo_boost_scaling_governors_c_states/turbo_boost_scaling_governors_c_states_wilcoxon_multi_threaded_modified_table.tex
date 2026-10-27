@@ -1,0 +1,31 @@
+\begin{table}[h!]
+  \caption{}
+  \label{tab:time_modified_wilcoxon_turbo_boost_scaling_governors_c_states}
+  \centering
+  \setlength{\tabcolsep}{10pt}
+
+  \resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c c c c c c c}
+  \toprule
+  \multirow{3}{*}{\textbf{Machine}}
+  & \multicolumn{4}{c}{\textbf{Single-threaded}}
+  & \multicolumn{6}{c}{\textbf{Multi-threaded}} \\
+  \cmidrule(lr){2-5}\cmidrule(lr){6-11}
+  & \multicolumn{2}{c}{\textbf{\shortstack{R+TurboBoost+Powersave/\\Schedutil+C0-9} vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost+Performance+C0 vs. \default{}}}
+  & \multicolumn{2}{c}{\textbf{\shortstack{R+TurboBoost+Powersave/\\Schedutil+C0-9} vs. \recommended{}}}
+  & \multicolumn{2}{c}{\textbf{\shortstack{MTR+TurboBoost+Powersave/\\Schedutil+C0-9} vs. \mtrecommended{}}}
+  & \multicolumn{2}{c}{\textbf{D-TurboBoost+Performance+C0 vs. \default{}}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+  & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL} & \textbf{ML} & \textbf{UL}
+  \\
+  \midrule
+  \idealserverUMA{}  & \sig{-28.31} & \sig{-27.54} & \sig{21.99} & \sig{19.73} & \sig{-30.49} & \sig{-34.77} & \sig{-20.47} & \sig{-24.07} & \sig{17.31} & \sig{19.51} \\
+  \busyserverUMA{}  & \sig{-23.71} & \sig{-24.07} & \sig{18.71} & \sig{19.31} & \sig{-23.74} & \sig{-26.30} & \sig{-17.70} & \sig{-23.08} & \sig{13.77} & \sig{22.88} \\
+  \laptop{}  & \sig{-61.70} & \sig{-67.55} & \sig{40.69} & \sig{44.98} & \sig{-60.58} & \sig{-60.79} & \notsig{3.92} & \notsig{0.66} & \sig{33.07} & \notsig{15.33} \\
+  \idealserverNUMA{}  & \sig{-20.23} & \sig{-26.30} & \sig{24.78} & \sig{23.31} & \sig{-25.05} & \sig{-33.16} & \sig{-14.62} & \sig{-55.26} & \notsig{3.09} & \sig{12.22} \\
+  \busyserverNUMA{}  & \sig{-12.13} & \sig{-18.53} & \sig{22.88} & \sig{17.24} & \sig{-13.57} & \sig{-20.67} & \sig{-17.41} & \sig{-52.94} & \sig{10.95} & \sig{12.76} \\
+  \bottomrule
+\end{tabular}
+  }
+\end{table}
